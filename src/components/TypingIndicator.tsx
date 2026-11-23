@@ -4,9 +4,9 @@ import { colors } from '../theme';
 /** Indicateur affiché pendant que l'IA prépare sa réponse. */
 export function TypingIndicator() {
   return (
-    <View style={styles.container} accessibilityLabel="Le tuteur écrit une réponse">
+    <View style={styles.container} accessibilityLabel="Le coach écrit une réponse">
       <ActivityIndicator size="small" color={colors.primary} />
-      <Text style={styles.text}>Le tuteur réfléchit…</Text>
+      <Text style={styles.text}>Le coach réfléchit…</Text>
     </View>
   );
 }

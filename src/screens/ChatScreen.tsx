@@ -52,7 +52,7 @@ export function ChatScreen() {
       <KeyboardAvoidingView style={styles.flex} behavior="padding">
         <View style={styles.header}>
           <View>
-            <Text style={styles.title}>CodeTuteur</Text>
+            <Text style={styles.title}>FitCoach</Text>
             {USE_MOCK && <Text style={styles.subtitle}>Mode démo (réponses simulées)</Text>}
           </View>
           <Pressable
@@ -86,8 +86,8 @@ export function ChatScreen() {
             <View style={styles.empty}>
               <Text style={styles.emptyTitle}>Salut ! 👋</Text>
               <Text style={styles.emptyText}>
-                Je suis ton tuteur de code. Pose-moi une question sur JavaScript, TypeScript ou
-                React Native, ou colle-moi un bug.
+                Je suis ton coach sportif. Demande-moi un programme d'entraînement, des conseils
+                sur un exercice ou un coup de motivation !
               </Text>
             </View>
           }

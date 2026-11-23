@@ -13,7 +13,7 @@ export function MessageBubble({ message }: Props) {
   return (
     <View
       style={[styles.bubble, isUser ? styles.user : styles.assistant]}
-      accessibilityLabel={`${isUser ? 'Vous' : 'Tuteur'} : ${message.text}`}
+      accessibilityLabel={`${isUser ? 'Vous' : 'Coach'} : ${message.text}`}
     >
       <Text style={[styles.text, isUser && styles.userText]} selectable>
         {message.text}

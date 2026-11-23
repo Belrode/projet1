@@ -110,9 +110,9 @@ async function callGemini(history: Message[]): Promise<string> {
 
 // --- Mode mock ---------------------------------------------------------------
 const MOCK_REPLIES = [
-  "Bonne question ! Une variable déclarée avec `const` ne peut pas être réassignée, mais si c'est un objet, son contenu peut changer :\n\nconst user = { nom: 'Ada' };\nuser.nom = 'Grace'; // ✅ autorisé\nuser = {};          // ❌ erreur\n\nQu'est-ce que tu essaies de faire exactement ?",
-  "Avant de te donner la réponse : que se passe-t-il selon toi quand `useState` est appelé ? Indice : le composant est ré-exécuté à chaque rendu.",
-  "En React Native, `FlatList` n'affiche que les éléments visibles à l'écran : c'est bien plus performant qu'un `.map()` dans une `ScrollView` pour les longues listes.",
+  "Super motivation ! 💪 Pour te proposer un programme adapté, dis-moi :\n1. Ton objectif (perte de poids, force, endurance…) ?\n2. Combien de séances par semaine ?\n3. Tu t'entraînes à la maison ou en salle ?",
+  "Voici une séance full body sans matériel (3 tours) :\n• 15 squats\n• 10 pompes (sur les genoux si besoin)\n• 30 s de gainage\n• 20 fentes alternées\n• 30 s de jumping jacks\n\nRécupère 1 min entre chaque tour. N'oublie pas 5 min d'échauffement avant !",
+  "Pour un squat propre : pieds écartés à largeur d'épaules, dos droit, poitrine sortie, et descends comme si tu t'asseyais sur une chaise. Erreur fréquente : laisser les genoux rentrer vers l'intérieur.",
   "(Réponse simulée) Je suis en mode mock : aucune vraie IA n'est appelée. Écris un message contenant le mot « erreur » pour tester l'affichage d'une erreur.",
 ];
 
