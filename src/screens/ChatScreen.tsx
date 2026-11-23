@@ -52,7 +52,7 @@ export function ChatScreen() {
       <KeyboardAvoidingView style={styles.flex} behavior="padding">
         <View style={styles.header}>
           <View>
-            <Text style={styles.title}>FitCoach</Text>
+            <Text style={styles.title}>CapitalBot</Text>
             {USE_MOCK && <Text style={styles.subtitle}>Mode démo (réponses simulées)</Text>}
           </View>
           <Pressable
@@ -86,8 +86,8 @@ export function ChatScreen() {
             <View style={styles.empty}>
               <Text style={styles.emptyTitle}>Salut ! 👋</Text>
               <Text style={styles.emptyText}>
-                Je suis ton coach sportif. Demande-moi un programme d'entraînement, des conseils
-                sur un exercice ou un coup de motivation !
+                Je connais les capitales de tous les pays. Demande-moi « Quelle est la capitale du
+                Pérou ? » ou écris « quiz » pour tester tes connaissances !
               </Text>
             </View>
           }

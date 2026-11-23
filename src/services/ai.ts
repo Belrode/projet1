@@ -110,9 +110,9 @@ async function callGemini(history: Message[]): Promise<string> {
 
 // --- Mode mock ---------------------------------------------------------------
 const MOCK_REPLIES = [
-  "Super motivation ! 💪 Pour te proposer un programme adapté, dis-moi :\n1. Ton objectif (perte de poids, force, endurance…) ?\n2. Combien de séances par semaine ?\n3. Tu t'entraînes à la maison ou en salle ?",
-  "Voici une séance full body sans matériel (3 tours) :\n• 15 squats\n• 10 pompes (sur les genoux si besoin)\n• 30 s de gainage\n• 20 fentes alternées\n• 30 s de jumping jacks\n\nRécupère 1 min entre chaque tour. N'oublie pas 5 min d'échauffement avant !",
-  "Pour un squat propre : pieds écartés à largeur d'épaules, dos droit, poitrine sortie, et descends comme si tu t'asseyais sur une chaise. Erreur fréquente : laisser les genoux rentrer vers l'intérieur.",
+  "La capitale du Japon est Tokyo 🇯🇵. C'est l'une des plus grandes agglomérations du monde, avec plus de 37 millions d'habitants.",
+  "Petit quiz ! 🌍 Quelle est la capitale de l'Australie ?",
+  "Bonne réponse si tu as dit Canberra ! Beaucoup de gens pensent à Sydney, mais Canberra a été choisie comme compromis entre Sydney et Melbourne.",
   "(Réponse simulée) Je suis en mode mock : aucune vraie IA n'est appelée. Écris un message contenant le mot « erreur » pour tester l'affichage d'une erreur.",
 ];
 

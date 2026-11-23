@@ -26,7 +26,7 @@ export function ChatInput({ onSend, disabled }: Props) {
         style={styles.input}
         value={text}
         onChangeText={setText}
-        placeholder="Pose ta question au coach…"
+        placeholder="Ex. : capitale du Canada ?"
         placeholderTextColor={colors.muted}
         multiline
         maxLength={2000}

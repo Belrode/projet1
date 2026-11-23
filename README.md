@@ -1,7 +1,7 @@
-# FitCoach : Chat IA (Mini-projet 1)
+# CapitalBot : Chat IA (Mini-projet 1)
 
-Application React Native (Expo + TypeScript) à écran unique pour discuter avec un **coach sportif** propulsé par l'IA.
-Le coach propose des programmes d'entraînement adaptés au niveau et à l'objectif de l'utilisateur, explique la bonne exécution des exercices et motive, en renvoyant vers un professionnel de santé en cas de douleur ou de blessure.
+Application React Native (Expo + TypeScript) à écran unique pour discuter avec **CapitalBot**, un assistant IA spécialisé dans les capitales des pays du monde.
+On peut lui demander la capitale d'un pays (avec une courte anecdote) ou lui demander un quiz pour tester ses connaissances.
 Un **mode démo (mock)** permet de tester l'application sans clé d'API.
 
 ## 📸 Captures d'écran
@@ -68,7 +68,7 @@ src/
 │   └── ErrorBanner.tsx      Message d'erreur + bouton Réessayer
 ├── services/
 │   ├── ai.ts                Appel Gemini (fetch), gestion des erreurs, mode mock
-│   └── prompts.ts           Prompt système du coach sportif
+│   └── prompts.ts           Prompt système de CapitalBot
 ├── types/chat.ts            Types Message / Role
 └── theme.ts                 Couleurs partagées
 ```
@@ -80,7 +80,7 @@ src/
 - [x] Écran de chat avec bulles utilisateur / IA visuellement différentes
 - [x] Champ de saisie + bouton « Envoyer » désactivé si le champ est vide
 - [x] Appel API avec `fetch` dans un fichier séparé (`src/services/ai.ts`)
-- [x] Prompt système : rôle de coach sportif (`src/services/prompts.ts`)
+- [x] Prompt système : rôle d'expert des capitales, avec mode quiz (`src/services/prompts.ts`)
 - [x] Indicateur de chargement pendant la réponse
 - [x] Erreurs visibles (réseau, timeout, clé invalide, quota, réponse vide) avec bouton « Réessayer »
 - [x] `KeyboardAvoidingView` + défilement automatique vers le dernier message
@@ -105,7 +105,7 @@ src/
 - Tout l'historique est renvoyé à chaque message : une très longue conversation consomme plus de tokens.
 - Le Markdown renvoyé par le modèle (`**gras**`, blocs de code) est affiché en texte brut.
 - Pas de streaming : la réponse s'affiche d'un coup.
-- Les conseils du coach sont générés par une IA : ils peuvent être imprécis et **ne remplacent pas l'avis d'un médecin ou d'un coach diplômé**.
+- Les réponses sont générées par une IA : elle peut se tromper, notamment pour les pays aux situations particulières (plusieurs capitales, capitale contestée).
 
 ## 👤 Auteur
 
