@@ -44,7 +44,7 @@ Avec `EXPO_PUBLIC_USE_MOCK=true` :
 
 - aucun appel réseau n'est fait, les réponses sont pré-écrites (`src/services/ai.ts`) ;
 - un délai de 1,2 s simule le temps de réponse (l'indicateur de chargement s'affiche) ;
-- **pour tester une erreur**, envoyez un message contenant le mot **« erreur »** : le bandeau rouge et le bouton « Réessayer » apparaissent ;
+- **pour tester une erreur**, envoyez un message contenant le mot **« erreur »** (erreur réseau) ou **« surcharge »** (serveur surchargé, comme un code 503) : le bandeau rouge et le bouton « Réessayer » apparaissent ;
 - l'en-tête affiche « Mode démo (réponses simulées) ».
 
 Le reste de l'application fonctionne exactement comme avec la vraie IA : seule la source de la réponse change.
@@ -83,7 +83,8 @@ src/
 - [x] Appel API avec `fetch` dans un fichier séparé (`src/services/ai.ts`)
 - [x] Prompt système : rôle d'expert des capitales, avec mode quiz (`src/services/prompts.ts`)
 - [x] Indicateur de chargement pendant la réponse
-- [x] Erreurs visibles (réseau, timeout, clé invalide, quota, réponse vide) avec bouton « Réessayer »
+- [x] Erreurs visibles (réseau, timeout, clé invalide, quota, serveur surchargé, réponse vide) avec bouton « Réessayer »
+- [x] Nouvel essai automatique (une fois, après 1,5 s) quand le serveur est temporairement indisponible (codes 500, 502, 503, 504)
 - [x] `KeyboardAvoidingView` + défilement automatique vers le dernier message
 - [x] Mode mock fonctionnel
 
