@@ -5,7 +5,8 @@ import { SYSTEM_PROMPT } from './prompts';
 // Les variables EXPO_PUBLIC_* doivent être lues avec la notation pointée
 // (process.env.EXPO_PUBLIC_X) : Expo les remplace par leur valeur au build.
 const API_KEY = process.env.EXPO_PUBLIC_AI_API_KEY ?? '';
-const MODEL = process.env.EXPO_PUBLIC_AI_MODEL || 'gemini-3.8-flash';
+// Modèle "lite" par défaut : réponses en ~1 s, largement suffisant pour des questions courtes.
+const MODEL = process.env.EXPO_PUBLIC_AI_MODEL || 'gemini-3.5-flash-lite';
 export const USE_MOCK = process.env.EXPO_PUBLIC_USE_MOCK === 'true';
 
 const API_URL = `https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`;

@@ -52,8 +52,9 @@ Le reste de l'application fonctionne exactement comme avec la vraie IA : seule l
 ## 🤖 Fournisseur et modèle d'IA
 
 - **Fournisseur :** Google Gemini (API REST `generateContent`)
-- **Modèle par défaut :** `gemini-3.8-flash` (modifiable via `EXPO_PUBLIC_AI_MODEL`)
-- **Pourquoi :** offre gratuite suffisante pour un projet de cours, modèle rapide (adapté au chat), et multimodal : la même clé servira pour le projet 3 (analyse d'images).
+- **Modèle par défaut :** `gemini-3.5-flash-lite` (modifiable via `EXPO_PUBLIC_AI_MODEL`)
+- **Pourquoi :** offre gratuite suffisante pour un projet de cours, et la même clé servira pour le projet 3 (analyse d'images).
+  J'ai d'abord utilisé `gemini-3.8-flash`, mais ses réponses prenaient de 8 s à plus de 90 s lors de mes tests, ce qui dépassait le timeout de 30 s de l'app. La version « lite » répond en général en moins d'une seconde, et des questions sur les capitales n'ont pas besoin d'un modèle plus puissant.
 
 ## 🗂️ Structure du projet
 
