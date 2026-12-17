@@ -18,7 +18,7 @@ Un **mode démo (mock)** permet de tester l'application sans clé d'API.
 
 ```bash
 git clone <url-du-depot>
-cd rn-ia-projet1-chat
+cd projet1
 npm install
 cp .env.example .env      # sous PowerShell : Copy-Item .env.example .env
 ```
